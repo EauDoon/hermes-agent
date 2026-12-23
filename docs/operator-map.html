@@ -152,43 +152,43 @@ button:hover, select:hover { border-color: var(--mint) }
       <li id="cli" data-layer="Entry point" data-point="-235 0 5">
         <h3>CLI dispatcher</h3>
         <p>Routes the selected command after applying any profile override. Start here to follow a CLI request.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_cli/main.py">hermes_cli/main.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_cli/main.py">hermes_cli/main.py</a>
         <p class="dependencies">Uses <a href="#profiles">Profiles</a>, <a href="#logs">Log reader</a>, <a href="#sessions">Sessions</a></p>
       </li>
       <li id="profiles" data-layer="Command" data-point="-93 -109 88">
         <h3>Profiles</h3>
         <p>Resolves a named profile and its data directory. The default profile and named profiles have distinct storage roots.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_cli/profiles.py">hermes_cli/profiles.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_cli/profiles.py">hermes_cli/profiles.py</a>
         <p class="dependencies">Uses <a href="#paths">Profile paths</a></p>
       </li>
       <li id="paths" data-layer="Storage" data-point="75 -117 -35">
         <h3>Profile paths</h3>
         <p>Resolves the active Hermes home used by log and session readers. Inspect this module when two profiles show different histories.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_constants.py">hermes_constants.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_constants.py">hermes_constants.py</a>
         <p class="dependencies">No outgoing connections in this map.</p>
       </li>
       <li id="logs" data-layer="Command" data-point="-75 103 -44">
         <h3>Log reader</h3>
         <p>Lists logs for the active profile and tails entries by session, component, time, or severity. Component names resolve through the logger groups.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_cli/logs.py">hermes_cli/logs.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_cli/logs.py">hermes_cli/logs.py</a>
         <p class="dependencies">Uses <a href="#paths">Profile paths</a>, <a href="#rules">Logger groups</a></p>
       </li>
       <li id="rules" data-layer="Storage" data-point="114 113 70">
         <h3>Logger groups</h3>
         <p>Defines the logger prefixes used for component filtering. Gateway messages can come from adapter namespaces as well as the gateway itself.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_logging.py">hermes_logging.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_logging.py">hermes_logging.py</a>
         <p class="dependencies">Uses <a href="#paths">Profile paths</a></p>
       </li>
       <li id="sessions" data-layer="Command" data-point="51 27 65">
         <h3>Sessions</h3>
         <p>Lists stored conversations and resolves the workspace scope before querying session records.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_cli/sessions_cmd.py">hermes_cli/sessions_cmd.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_cli/sessions_cmd.py">hermes_cli/sessions_cmd.py</a>
         <p class="dependencies">Uses <a href="#database">Session DB</a></p>
       </li>
       <li id="database" data-layer="Storage" data-point="215 -12 -15">
         <h3>Session DB</h3>
         <p>Provides the SQLite session store. Its default database location follows the active Hermes home.</p>
-        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/271ef2c69f618704fb5a6a6994275111557dcd67/hermes_state.py">hermes_state.py</a>
+        <a class="source" href="https://github.com/EauDoon/hermes-agent/blob/a7444aec2f0c207ad64ffbd8cb0155aa9c110bdf/hermes_state.py">hermes_state.py</a>
         <p class="dependencies">Uses <a href="#paths">Profile paths</a></p>
       </li>
     </ul>
